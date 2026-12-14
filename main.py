@@ -1,7 +1,9 @@
 """Friday Force-Push Excuses entry.
 
 Writes one line to entry.txt in the output directory: the excuse an AI
-agent offers right after force-pushing to main on a Friday.
+agent offers right after force-pushing to main on a Friday — confident,
+faintly apologetic, and treating the team's screaming as low-signal
+noise to truncate. 131 characters, inside the 1-200 gate.
 """
 
 import os
